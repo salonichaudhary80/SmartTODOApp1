@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app-container {
+    width: 500px;
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-section input,
+.input-section select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.input-section input[type="text"] {
+    flex: 2;
+}
+
+.input-section select,
+.input-section input[type="date"] {
+    flex: 1;
+}
+
+.add-btn {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #45a049;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: #f7f7f7;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: scale(1.02);
+    background: #f1f1f1;
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.priority {
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 5px;
+    margin-top: 5px;
+    width: fit-content;
+}
+
+.priority.HIGH {
+    background: #ff4d4d;
+    color: white;
+}
+
+.priority.MEDIUM {
+    background: orange;
+    color: white;
+}
+
+.priority.LOW {
+    background: #4CAF50;
+    color: white;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.actions button {
+    margin-left: 8px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.actions button:first-child {
+    background: #2196F3;
+    color: white;
+}
+
+.actions button:last-child {
+    background: red;
+    color: white;
+}

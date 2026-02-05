@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Todo App</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- APP TITLE -->
+    <h1 class="app-title">📝 Todo List</h1>
+    <p class="app-subtitle">Plan your tasks, stay productive</p>
+
+    <div class="input-section">
+
+        <input type="text" id="taskInput" placeholder="Enter task">
+
+        <select id="priority">
+            <option value="LOW">Low</option>
+            <option value="MEDIUM">Medium</option>
+            <option value="HIGH">High</option>
+        </select>
+
+        <input type="date" id="dueDate">
+
+        <button class="add-btn" onclick="addTask()">Add</button>
+
+    </div>
+
+    <ul id="todoList"></ul>
+
+    <p id="emptyMessage">No tasks yet. Add your first task!</p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
